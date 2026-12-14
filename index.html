@@ -664,16 +664,16 @@ dialog::backdrop{background:rgba(8,5,3,.72);-webkit-backdrop-filter:blur(3px);ba
 
 <div id="toast" role="status" aria-live="polite"></div>
 
-<script id="ledger-state" type="application/json">{"v": 1, "sample": false, "nights": [{"id": "nmu9mlurrmyn4", "date": "2026-09-19", "results": {"זיו": 3, "אלדר": 2, "פלח": 1, "אלוש": 0, "פיטרו": 0, "עומר": 0, "אלבז": null}}]}</script>
+<script id="ledger-state" type="application/json">{"v": 1, "sample": false, "nights": [{"id": "nmu9mlurrmyn4", "date": "2026-09-19", "results": {"זיו": 3, "אלדר": 2, "פלח": 1, "אלוש": 0, "פיטרו": 0, "עומר": 0}}]}</script>
 
 <script>
 (function(){
   "use strict";
 
   /* ── players ─────────────────────────────────────────────────────── */
-  var PLAYERS = ["זיו","אלדר","פלח","אלוש","פיטרו","עומר","אלבז"];
+  var PLAYERS = ["זיו","אלדר","פלח","אלוש","פיטרו","עומר"];
   var CHIP = {"זיו":"var(--c3)","אלדר":"var(--c5)","פלח":"var(--c7)","אלוש":"var(--c6)",
-              "פיטרו":"var(--c2)","עומר":"var(--c4)","אלבז":"var(--c1)"};
+              "פיטרו":"var(--c2)","עומר":"var(--c4)"};
 
   /* ── seed: ten example nights, Thursdays, July–September 2026 ────── */
   function seed(){
